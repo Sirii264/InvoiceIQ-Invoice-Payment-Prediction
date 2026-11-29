@@ -1,0 +1,37 @@
+
+INVOICEIQ – WEEK 4 CLASSIFICATION EVALUATION
+
+Project: Invoice Payment Delay & Cash-Flow Intelligence
+
+OBJECTIVE:
+Predict whether an invoice will be paid late.
+
+DATASET:
+Confirmed paid invoices were selected for target creation.
+
+TARGET:
+0 = On-time or early payment
+1 = Late payment
+
+VALIDATION FINDINGS:
+- Confirmed paid invoices: 1,358,819
+- Confirmed late payments: 0
+- On-time or early payments: 1,358,819
+- Target contains only one class.
+
+BASELINE:
+A majority-class DummyClassifier was evaluated as a diagnostic baseline.
+
+MODEL STATUS:
+- Logistic Regression: Not trained
+- Random Forest: Not trained
+- XGBoost: Not trained
+
+REASON:
+The dataset does not contain confirmed positive late-payment examples.
+Training classifiers with a single target class would not provide
+meaningful predictive evaluation.
+
+CONCLUSION:
+Corrected data containing verified late and on-time payments is
+required before meaningful classification model development.

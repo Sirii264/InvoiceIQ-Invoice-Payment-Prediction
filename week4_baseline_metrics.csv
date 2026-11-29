@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score,Status
+Majority Class Baseline,1.0,0.0,0.0,0.0,Diagnostic only – single target class

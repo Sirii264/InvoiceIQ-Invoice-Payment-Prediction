@@ -1,0 +1,5 @@
+Model,Status,Reason
+Dummy Classifier,Evaluated as baseline,Majority-class reference
+Logistic Regression,Not trained,Only one target class
+Random Forest,Not trained,Only one target class
+XGBoost,Not trained,Only one target class
