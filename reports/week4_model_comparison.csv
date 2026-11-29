@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC,PR_AUC,Status
+Majority Class Baseline,,,,,,,Diagnostic only
+Logistic Regression,,,,,,,Not trained – insufficient target classes
+Random Forest,,,,,,,Not trained – insufficient target classes
+XGBoost,,,,,,,Not trained – insufficient target classes
